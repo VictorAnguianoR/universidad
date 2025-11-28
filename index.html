@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universidad Patito - Inicio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header role="banner">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+      <div>
+        <a href="index.html" aria-label="Universidad Patito home"><img src="logo.png" alt="Logotipo Universidad Patito" style="height:48px;vertical-align:middle"></a>
+        <span style="margin-left:.5rem;font-weight:700">Universidad Patito</span>
+      </div>
+      <nav role="navigation" aria-label="Main navigation">
+        <a href="index.html">Inicio</a>
+        <a href="programas.html">Programas</a>
+        <a href="contacto.html">Contacto</a>
+        <a class="cta" href="programas.html">Solicita Información</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main role="main" class="container" id="main-content">
+  <h1>Bienvenido a la Universidad Patito</h1>
+  <p>La Universidad Patito es una institución educativa dedicada a brindar oportunidades de aprendizaje accesibles, prácticas y enfocadas en competencias reales. A través de nuestros programas queremos fomentar pensamiento crítico, colaboración y habilidades técnicas.</p>
+  <p>Nuestro enfoque combina clases teóricas con proyectos prácticos, tutorías y actividades extracurriculares que complementan la formación profesional.</p>
+
+  <section aria-labelledby="about-heading">
+    <h2 id="about-heading">Sobre Nosotros</h2>
+    <p>Fundada con la visión de acercar la educación a comunidades diversas, la Universidad Patito busca generar espacios de aprendizaje inclusivos y flexibles. Contamos con laboratorios, áreas de estudio y apoyo académico.</p>
+    <p>Nuestros docentes están comprometidos con la mejora continua y la innovación pedagógica para ofrecer experiencias de calidad.</p>
+    <img src="campus.jpg" alt="Vista panorámica del campus con edificios y áreas verdes">
+  </section>
+
+  <section aria-labelledby="programs-preview">
+    <h2 id="programs-preview">Programas Destacados</h2>
+    <p>Ofrecemos licenciaturas y cursos cortos en áreas como Ingeniería en Sistemas, Administración, Diseño y Ciencias Sociales. Cada programa incluye contenido actualizado y prácticas profesionales.</p>
+    <p>Consulta la lista completa de programas y requisitos en la página de Programas. Si quieres saber más, solicita información desde el botón de contacto.</p>
+    <p><a href="programas.html"  class="link-body" >Ver todos los programas (enlace interno)</a></p>
+    <p><a href="https://www.unesco.org" target="_blank" rel="noopener"  class="link-body" >Información externa sobre educación</a></p>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- ⭐ NUEVA SECCIÓN DE VIDEO (NORMAL + AUDIO DESCRIPTION) ⭐ -->
+  <!-- ========================================================= -->
+  <section aria-labelledby="video-heading">
+    <h2 id="video-heading">Video Institucional (con subtítulos y audio description)</h2>
+    <p>El siguiente video presenta una visión general del campus y de las actividades de la universidad. Puedes elegir si ver la versión normal o la versión con narración de Audio Description.</p>
+
+    <!-- Selector accesible -->
+    <fieldset style="margin: 1rem 0;">
+      <legend><strong>Selecciona la versión del video:</strong></legend>
+
+      <label style="display:block;margin-bottom:.25rem;">
+        <input type="radio" name="video-version" value="normal" checked>
+        Versión normal
+      </label>
+
+      <label style="display:block;">
+        <input type="radio" name="video-version" value="ad">
+        Versión con Audio Description
+      </label>
+    </fieldset>
+
+    <!-- Video NORMAL -->
+    <video controls width="720" aria-describedby="video-desc" id="video-normal">
+      <source src="video.mp4" type="video/mp4">
+      <track kind="captions" src="captions.vtt" srclang="en" label="English captions" default>
+      Your browser does not support the video element.
+    </video>
+
+    <!-- Video con Audio Description -->
+    <video controls width="720" aria-describedby="video-desc" id="video-ad" style="display:none;">
+      <source src="video_ad.mp4" type="video/mp4">
+      <track kind="captions" src="captions.vtt" srclang="en" label="English captions">
+      Your browser does not support the video element.
+    </video>
+
+
+  </section>
+
+  <!-- Script para alternar videos -->
+  <script>
+    const normalVideo = document.getElementById('video-normal');
+    const adVideo = document.getElementById('video-ad');
+
+    document.querySelectorAll('input[name="video-version"]').forEach(radio => {
+      radio.addEventListener('change', () => {
+        if (radio.value === 'normal') {
+          adVideo.pause();
+          adVideo.style.display = "none";
+          normalVideo.style.display = "block";
+        } else {
+          normalVideo.pause();
+          normalVideo.style.display = "none";
+          adVideo.style.display = "block";
+        }
+      });
+    });
+  </script>
+  <!-- ========================================================= -->
+
+
+  <section aria-labelledby="news-heading">
+    <h2 id="news-heading">Noticias y Eventos</h2>
+    <article aria-labelledby="news1">
+      <h3 id="news1">Open Day - Jornada de Puertas Abiertas</h3>
+      <p class="article-meta"><b>Fecha: 15 de diciembre</b></p>
+      <p>Participa en la jornada de puertas abiertas para conocer nuestros programas, hablar con docentes y visitar las instalaciones. Habrá charlas informativas y recorridos guiados.</p>
+      <p>Regístrate para el Open Day desde la página de contacto o a través del formulario de inscripción.</p>
+      <p><a href="contacto.html#open-day" class="link-body">Inscribirme al Open Day (enlace interno)</a></p>
+    </article>
+  </section>
+
+</main>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+      <div>
+        <p><strong>Universidad Patito</strong><br>Contacto: <a href="mailto:contacto@patito.com">contacto@patito.com</a></p>
+        <p class="article-meta">Dirección: Av. Ejemplo 123, Ciudad Educativa</p>
+      </div>
+      <div class="links">
+        <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">WAI - W3C (Accesibilidad)</a>
+        <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a>
+        <a href="https://www.pexels.com" target="_blank" rel="noopener">Imágenes libres (Pexels)</a>
+      </div>
+    </div>
+    <p style="margin-top:.75rem;font-size:.9rem;color:#d1d5db">© Universidad Patito - Proyecto académico</p>
+  </div>
+</footer>
+
+</body>
+</html>

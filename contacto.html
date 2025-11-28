@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universidad Patito - Contacto</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header role="banner">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+      <div>
+        <a href="index.html" aria-label="Universidad Patito home"><img src="logo.png" alt="Logotipo Universidad Patito" style="height:48px;vertical-align:middle"></a>
+        <span style="margin-left:.5rem;font-weight:700">Universidad Patito</span>
+      </div>
+      <nav role="navigation" aria-label="Main navigation">
+        <a href="index.html">Inicio</a>
+        <a href="programas.html">Programas</a>
+        <a href="contacto.html">Contacto</a>
+        <a class="cta" href="programas.html">Solicita Información</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main role="main" class="container">
+  <h1>Contacto e Inscripciones</h1>
+  <p>Si deseas más información sobre nuestros programas, eventos o procesos de admisión, utiliza el formulario de contacto o visita la oficina de admisiones.</p>
+  <p>Nos esforzamos por responder en un plazo razonable. Si el asunto es urgente, envía un correo con el asunto: URGENTE.</p>
+
+  <section aria-labelledby="contact-form">
+    <h2 id="contact-form">Formulario de Contacto</h2>
+    <p>Completa los campos obligatorios marcados con <span class="badge">Requerido</span>.</p>
+    <p>Los campos obligatorios también incluyen atributos ARIA para soporte no visual.</p>
+
+    <form action="#" method="post" aria-labelledby="contact-form" novalidate>
+      <div class="form-field">
+        <label for="name">Nombre <span aria-hidden="true" class="badge">Requerido</span></label>
+        <input id="name" name="name" type="text" required aria-required="true" placeholder="Tu nombre completo">
+      </div>
+
+      <div class="form-field">
+        <label for="email">Email <span aria-hidden="true" class="badge">Requerido</span></label>
+        <input id="email" name="email" type="email" required aria-required="true" placeholder="tu@correo.com">
+      </div>
+
+      <div class="form-field">
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="5" placeholder="Escribe tu consulta"></textarea>
+      </div>
+
+      <div class="form-field">
+        <label for="program">Programa de interés</label>
+        <select id="program" name="program">
+          <option value="">-- Selecciona --</option>
+          <option>Ingeniería en Sistemas</option>
+          <option>Administración</option>
+          <option>Diseño</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-submit-dark">Enviar</button>
+    </form>
+  </section>
+
+  <section aria-labelledby="visit">
+    <h2 id="visit">Visítanos / Open Day</h2>
+    <p>Ven a nuestro Open Day y conoce las instalaciones. El Open Day incluye charlas, talleres breves y recorridos guiados.</p>
+    <p>Regístrate online o utiliza el enlace interno para reservar tu lugar.</p>
+    <p><a class="link-body" href="#open-day" id="open-day">Reservar lugar</a></p>
+    <img src="mapa.jpg" alt="Mapa indicando la ubicación del campus y las entradas principales">
+  </section>
+
+</main>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+      <div>
+        <p><strong>Universidad Patito</strong><br>Contacto: <a href="mailto:contacto@patito.com">contacto@patito.com</a></p>
+        <p class="article-meta">Dirección: Av. Ejemplo 123, Ciudad Educativa</p>
+      </div>
+      <div class="links">
+        <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">WAI - W3C (Accesibilidad)</a>
+        <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a>
+        <a href="https://www.pexels.com" target="_blank" rel="noopener">Imágenes libres (Pexels)</a>
+      </div>
+    </div>
+    <p style="margin-top:.75rem;font-size:.9rem;color:#d1d5db">© Universidad Patito - Proyecto académico</p>
+  </div>
+</footer>
+
+</body>
+</html>
